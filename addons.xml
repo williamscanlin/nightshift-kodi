@@ -1,0 +1,11 @@
+<addons>
+<addon id="repository.nightshift" name="Nightshift Repository" version="1.0.0" provider-name="williamscanlin">
+<extension point="xbmc.addon.repository"><dir minversion="21.0.0">
+<info>https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/addons.xml</info><checksum>https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/addons.xml.md5</checksum><datadir>https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/zips/</datadir>
+</dir></extension>
+<extension point="xbmc.addon.metadata"><summary lang="en_GB">Nightshift skins for Kodi 21</summary><description lang="en_GB">Nightshift Afterdark and repository updates from williamscanlin/nightshift-kodi.</description><platform>all</platform></extension></addon>
+<addon id="skin.nightshift.afterdark" version="4.0.0" name="Nightshift Afterdark" provider-name="Nightshift Afterdark • Estuary by phil65 and Ichabod Fletchman">
+<requires><import addon="xbmc.gui" version="5.17.0"/></requires>
+<extension point="xbmc.gui.skin" debugging="false"><res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/></extension>
+<extension point="xbmc.addon.metadata"><summary lang="en_GB">Nightshift Afterdark for Kodi 21</summary><description lang="en_GB">Estuary with a replacement home screen for Umbrella and The Crew. Original home customization settings do not apply.</description><platform>all</platform><license>CC BY-SA 4.0, GPL-2.0</license></extension></addon>
+</addons>

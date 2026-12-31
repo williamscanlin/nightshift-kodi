@@ -1,5 +1,7 @@
 # Nightshift Afterdark 4.0.0
 
+[Download the Nightshift repository installer](https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/repo.zip). In Kodi 21 use Add-ons → Install from zip file → repo.zip, then Install from repository → Nightshift Repository → Look and feel → Skin → Nightshift Afterdark.
+
 [Download the Kodi 21 skin](https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/skin.nightshift.afterdark-4.0.0.zip) · [Previous version 3.0](https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/skin.nightshift.shelves-3.0.0.zip)
 
 ![Home screen preview](Nightshift-Afterdark.png)

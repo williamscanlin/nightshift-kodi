@@ -1,11 +1,13 @@
-# Nightshift Shelves 3.0.0
+# Nightshift Afterdark 4.0.0
 
-A Kodi 21 Omega skin for a 16:9 display and a directional remote. Based on Team Kodi's Estuary. This build has passed archive and navigation checks. Shield playback testing is pending.
+[Download the Kodi 21 skin](https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/skin.nightshift.afterdark-4.0.0.zip) · [Previous version 3.0](https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/skin.nightshift.shelves-3.0.0.zip)
 
-[Download the installable ZIP](https://raw.githubusercontent.com/williamscanlin/nightshift-kodi/main/skin.nightshift.shelves-3.0.0.zip)
+![Home screen preview](Nightshift-Afterdark.png)
 
-Save the ZIP without extracting it. In Kodi choose Add-ons → Install from zip file, select the saved ZIP and accept the skin change. GitHub's Code → Download ZIP packages the entire repository and is unsuitable for Kodi installation.
+Save the linked ZIP intact. In Kodi choose Add-ons → Install from zip file and select it. Switch skins under Settings → Interface → Skin. Version 4 installs separately. Use the linked package above, as GitHub's source archive contains multiple versions.
 
-The shelves use Umbrella 6.8.06 routes. Resume data requires configured watch history in Umbrella. Live Sports opens The Crew. The skin includes no third-party video add-ons, credentials or media. To switch back, choose Settings → Interface → Skin → Estuary.
+From Home, press Up for Discover and Customize. Select a shelf category with OK, then press Down to browse up to 18 items. Open full list for more. Choose Chicago, Summit or Orbit. Fanart, plot excerpts and zoom are off by default. Reset Nightshift restores these display preferences only.
 
-See LICENSE.txt and CHANGES.txt inside the ZIP for licensing and source details.
+Designed for Kodi 21 on a 16:9 display. Shield testing pending. The shelves use Umbrella 6.8.06 routes. Resume bars depend on available watch history and progress metadata. Live Sports opens The Crew. No video add-ons, account credentials or streams included.
+
+Each ZIP contains the editable XML and media. Based on Team Kodi's Estuary. See LICENSE.txt and CHANGES.txt inside each package.
